@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Food-Website</title>
+
+    <!-- css link tag added -->
+    <link rel="stylesheet" href="style1.css">
+
+    <!-- responsive css link added -->
+    <link rel="stylesheet" href="responsive.css">
+
+    <!-- font awesome cdn link added -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+    <!-- div for background image -->
+    <div class="bac_container">
+
+        <!-- header section start -->
+        <header class="header">
+            <div class="logo">
+                <a href="#"><i class="fa-solid fa-utensils"></i>RESTURANT</a>
+            </div>
+            <div class="hamburger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+
+            <!-- nav section start -->
+            <nav class="nav_bar">
+                <ul class="navigation_list">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="#">Service</a></li>
+                    <li><a href="#">Menus</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+            <!-- nav section end -->
+
+        </header>
+        <!-- header section end -->
+        <div class="sec_content">
+            <h1>Our Menus</h1>
+        </div>
+    </div>
+
+    <section class="menu">
+        <!-- title -->
+        <div class="title">
+            <h2>our menu</h2>
+            <div class="underline"></div>
+        </div>
+        <!-- filter buttons -->
+        <div class="btn-container">
+            <button class="filter-btn" type="button" data-id="all">all</button>
+            <button class="filter-btn" type="button" data-id="breakfast">
+                breakfast
+            </button>
+            <button class="filter-btn" type="button" data-id="lunch">lunch</button>
+            <button class="filter-btn" type="button" data-id="shakes">
+                shakes
+            </button>
+        </div>
+        <!-- menu items -->
+        <div class="section-center">
+            <!-- single item -->
+            <article class="menu-item">
+                <img src="menu-item.jpeg" class="photo" alt="menu item" />
+                <div class="item-info">
+                    <header>
+                        <h4>buttermilk pancakes</h4>
+                        <h4 class="price">$15</h4>
+                    </header>
+                    <p class="item-text">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque
+                        quidem nihil exercitationem fugiat facilis distinctio nulla aut
+                        voluptas deleniti? Laboriosam!
+                    </p>
+                </div>
+            </article>
+            <!-- end of single item -->
+        </div>
+    </section>
+
+    <!-- footer section start -->
+    <footer class="footer">
+        <div class="footer_container">
+            <div class="sec aboutus">
+                <h3>About Us</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe, perspiciatis. Sit, nobis architecto
+                    delectus laborum quae fugit nihil voluptate quisquam.</p>
+                <ul class="sci">
+                    <li><a href="#"><i class="fa-brands fa-square-instagram"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-square-facebook"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-square-twitter"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-linkedin"></i></a></li>
+                </ul>
+            </div>
+            <div class="sec quicklink">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Menus</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="sec quicklink">
+                <h3>Shops</h3>
+                <ul>
+                    <li><a href="#">Men</a></li>
+                    <li><a href="#">Women</a></li>
+                    <li><a href="#">Kids</a></li>
+                </ul>
+            </div>
+            <div class="sec contact">
+                <h3>Contact Us</h3>
+                <ul class="infos">
+                    <li>
+                        <span><i class="fa-solid fa-phone"></i></span>
+                        <p>
+                            <a href="#">+91 9284194469</a>
+                        </p>
+                    </li>
+                    <li>
+                        <span><i class="fa-solid fa-envelope"></i></span>
+                        <p>
+                            <a href="#">muku6621v@gmail.com</a>
+                        </p>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+    <div class="copyright">
+        <p>Copyright 2023 online tutorial. All right reserved.</p>
+    </div>
+    <!-- footer section end -->
+
+    <!-- script js file -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
